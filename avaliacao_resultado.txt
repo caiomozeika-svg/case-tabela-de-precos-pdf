@@ -1,0 +1,6 @@
+Itens encontrados: 104/104 (100%)
+Preços exatamente iguais: 104/104
+Situação correta (preço / sob consulta / indisponível): 104/104
+Itens a mais (não existem no PDF): 0
+Nome do produto escrito diferente: 7 (ex.: 'Poltrona Jucara')
+Errata capturada: sim
